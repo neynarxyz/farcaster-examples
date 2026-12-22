@@ -13,7 +13,7 @@
     "dotenv": "^16.4.5",
     "frog": "^0.18.3",
     "hono": "^4.10.2",
-    "vite": "^6.3.5"
+    "vite": "^6.4.6"
   },
   "devDependencies": {
     "@types/bun": "^1.2.4",
@@ -21,7 +21,7 @@
   },
   "resolutions": {
     "axios": "^1.12.2",
-    "vite": "^6.3.5",
+    "vite": "^6.4.6",
     "esbuild": "^0.25.10",
     "glob": "^11.1.0",
     "valibot": "^1.2.0",
